@@ -1,0 +1,1 @@
+ZIP archives can also be opened to append files/directories so that there is no overwriting.
