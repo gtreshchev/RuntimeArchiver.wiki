@@ -9,3 +9,6 @@ There're two ways to install the plugin:
 
 ## Basic internal description
 Plugin uses TDEF low level compressor and TINFL decompressor for zip archives.
+
+## Full example of archiving and unarchiving files
+![Full example](https://github.com/gtreshchev/UnrealArchiver/raw/main/Resources/Documentation/fullexample.png)
