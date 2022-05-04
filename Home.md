@@ -12,3 +12,5 @@ Plugin uses TDEF low level compressor and TINFL decompressor for zip archives.
 
 ## Full example of archiving and unarchiving files
 ![Full example](https://github.com/gtreshchev/UnrealArchiver/raw/main/Resources/Documentation/fullexample.png)
+
+P.S. If this looks rather confusing to you and you want simpler operations, see the [asynchronous operations example](https://github.com/gtreshchev/UnrealArchiver/wiki/4.-Recursive-operations).
