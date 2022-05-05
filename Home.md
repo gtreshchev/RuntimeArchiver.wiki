@@ -1,16 +1,16 @@
-![Unreal Archiver Documentation](https://github.com/gtreshchev/UnrealArchiver/raw/main/Resources/Documentation/banner.jpg)
+![Runtime Archiver Documentation](https://github.com/gtreshchev/RuntimeArchiver/raw/main/Resources/Documentation/banner.jpg)
 
-Unreal Archiver is an open-source plugin for archiving and unarchiving files and directories. Currently supports ZIP format.
+Runtime Archiver is an open-source plugin for archiving and unarchiving files and directories. Currently supports ZIP format.
 
 ## How to install
 There're two ways to install the plugin:
-1. [Through the marketplace (not supported yet)](https://www.unrealengine.com/marketplace/product/unreal-archiver).
-2. Manual installation. Select and download [the release](https://github.com/gtreshchev/UnrealArchiver/releases) for the required engine version, extract the archive into your plugins project folder to get the following path: **"[ProjectName] / Plugins / UnrealArchver"**.
+1. [Through the marketplace (not supported yet)](https://www.unrealengine.com/marketplace/product/runtime-archiver).
+2. Manual installation. Select and download [the release](https://github.com/gtreshchev/RuntimeArchiver/releases) for the required engine version, extract the archive into your plugins project folder to get the following path: **"[ProjectName] / Plugins / RuntimeArchver"**.
 
 ## Basic internal description
 Plugin uses TDEF low level compressor and TINFL decompressor for zip archives.
 
 ## Full example of archiving and unarchiving files
-![Full example](https://github.com/gtreshchev/UnrealArchiver/raw/main/Resources/Documentation/fullexample.png)
+![Full example](https://github.com/gtreshchev/RuntimeArchver/raw/main/Resources/Documentation/fullexample.png)
 
-P.S. If this looks rather confusing to you and you want something simpler, check out the [async operations example](https://github.com/gtreshchev/UnrealArchiver/wiki/3.-Async-operations).
+P.S. If this looks rather confusing to you and you want something simpler, check out the [async operations example](https://github.com/gtreshchev/RuntimeArchver/wiki/3.-Async-operations).
