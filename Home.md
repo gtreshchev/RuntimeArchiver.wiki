@@ -11,6 +11,6 @@ There're two ways to install the plugin:
 Plugin uses TDEF low level compressor and TINFL decompressor for zip archives.
 
 ## Full example of archiving and unarchiving files
-![Full example](https://github.com/gtreshchev/RuntimeArchver/raw/main/Resources/Documentation/fullexample.png)
+![Full example](https://github.com/gtreshchev/RuntimeArchiver/raw/main/Resources/Documentation/fullexample.png)
 
 P.S. If this looks rather confusing to you and you want something simpler, check out the [async operations example](https://github.com/gtreshchev/RuntimeArchver/wiki/3.-Async-operations).
