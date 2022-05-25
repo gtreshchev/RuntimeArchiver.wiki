@@ -8,7 +8,8 @@ There're two ways to install the plugin:
 2. Manual installation. Select and download [the release](https://github.com/gtreshchev/RuntimeArchiver/releases) for the required engine version, extract the archive into your plugins project folder to get the following path: **"[ProjectName] / Plugins / RuntimeArchver"**.
 
 ## Basic internal description
-Plugin uses TDEF low level compressor and TINFL decompressor for zip archives.
+Plugin uses TDEF low level compressor and TINFL decompressor for zip archives.<br>
+Tar archiver complies with the [basic specification](https://www.gnu.org/software/tar/manual/html_node/Standard.html) except for additional fields such as Magic, Version, UName/GName and others. The archiver also supports only files and folders.
 
 ## Full example of archiving and unarchiving files
 ![Full example](https://github.com/gtreshchev/RuntimeArchiver/raw/main/Resources/Documentation/fullexample.png)
