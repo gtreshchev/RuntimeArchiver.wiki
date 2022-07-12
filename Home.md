@@ -4,7 +4,7 @@ Runtime Archiver is an open-source plugin for archiving and unarchiving files an
 
 ## How to install
 There're two ways to install the plugin:
-1. [Through the marketplace (not supported yet)](https://www.unrealengine.com/marketplace/product/runtime-archiver).
+1. [Through the marketplace](https://www.unrealengine.com/marketplace/product/runtime-archiver).
 2. Manual installation. Select and download [the release](https://github.com/gtreshchev/RuntimeArchiver/releases) for the required engine version, extract the archive into your plugins project folder to get the following path: **"[ProjectName] / Plugins / RuntimeArchver"**.
 
 ## Basic internal description
