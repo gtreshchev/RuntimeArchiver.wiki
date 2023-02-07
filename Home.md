@@ -1,6 +1,6 @@
 ![Runtime Archiver Documentation](https://github.com/gtreshchev/RuntimeArchiver/raw/main/Resources/Documentation/banner.jpg)
 
-Runtime Archiver is an open-source plugin for archiving and unarchiving files and directories. Currently supports ZIP format.
+Runtime Archiver is an open-source plugin for archiving and unarchiving files and directories. Currently supports Zip, Oodle, Tar, LZ4 and GZip formats.
 
 ## How to install
 There're two ways to install the plugin:
