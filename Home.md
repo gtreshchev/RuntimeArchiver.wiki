@@ -9,7 +9,7 @@ There're two ways to install the plugin:
 
 ## Basic internal description
 Plugin uses TDEF low level compressor and TINFL decompressor for zip archives.<br>
-Tar archiver complies with the [basic specification](https://www.gnu.org/software/tar/manual/html_node/Standard.html) except for additional fields such as Magic, Version, UName/GName and others. The archiver also supports only files and folders.
+The tar archiver complies with the [basic specification](https://www.gnu.org/software/tar/manual/html_node/Standard.html) but does not include additional fields like Magic, Version, UName/GName, and others. It only supports files and directories.
 
 ## Full example of archiving and unarchiving files
 ![Full example](https://github.com/gtreshchev/RuntimeArchiver/raw/main/Resources/Documentation/fullexample.png)
