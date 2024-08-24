@@ -3,9 +3,7 @@
 Runtime Archiver is an open-source plugin for archiving and unarchiving files and directories. Currently supports Zip, Oodle, Tar, LZ4 and GZip formats.
 
 ## How to install
-There are two ways to install the plugin:
-1. [Through the marketplace](https://www.unrealengine.com/marketplace/product/runtime-archiver).
-2. Manual installation. Select and download [the release](https://github.com/gtreshchev/RuntimeArchiver/releases) for the required engine version, extract the archive into your plugins project folder to get the following path: **"[ProjectName] / Plugins / RuntimeArchver"**. Afterward, regenerate the project files and rebuild the project.
+[Marketplace link](https://www.unrealengine.com/marketplace/product/runtime-archiver).
 
 ## Basic internal description
 Plugin uses TDEF low level compressor and TINFL decompressor for zip archives.<br>
