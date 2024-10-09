@@ -1,12 +1,3 @@
-![Runtime Archiver Documentation](https://github.com/gtreshchev/RuntimeArchiver/raw/main/Resources/Documentation/banner.jpg)
+All documentation has been moved to our dedicated site for easier access.
 
-Runtime Archiver is an open-source plugin for archiving and unarchiving files and directories. Currently supports Zip, Oodle, Tar, LZ4 and GZip formats.
-
-## Basic internal description
-Plugin uses TDEF low level compressor and TINFL decompressor for zip archives.<br>
-The tar archiver complies with the [basic specification](https://www.gnu.org/software/tar/manual/html_node/Standard.html) but does not include additional fields like Magic, Version, UName/GName, and others. It only supports files and directories.
-
-## Full example of archiving and unarchiving files
-![Full example](https://github.com/gtreshchev/RuntimeArchiver/raw/main/Resources/Documentation/fullexample.png)
-
-P.S. If this looks rather confusing to you and you want something simpler, check out the [async operations example](https://github.com/gtreshchev/RuntimeArchiver/wiki/3.-Async-operations).
+👉 [Visit the Documentation](https://docs.georgy.dev/runtime-archiver)
